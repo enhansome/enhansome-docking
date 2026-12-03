@@ -21,7 +21,7 @@
                 "open_issues": 96,
                 "owner": "forlilab",
                 "repo": "AutoDock-Vina",
-                "stars": 1109,
+                "stars": 1110,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:33:05.589Z"
@@ -89,7 +89,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T00:07:18.810Z",
+    "last_updated": "2026-12-03T05:24:04.532Z",
     "original_repository_info": {
       "archived": false,
       "description": "An awesome & curated list of docking papers",
